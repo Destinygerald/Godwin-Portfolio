@@ -1,0 +1,111 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html::view-transition {
+  navigation: auto;
+}
+
+::view-transition-new(root) {
+  /* animation: fadeIn 4s ease forwards; */
+  z-index: 2;
+}
+
+::view-transition-old(root) {
+  /* animation: fadeOut 4s ease forwards; */
+  /* animation-delay: 0.3s; */
+  z-index: 1;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+html,
+body,
+#root {
+  --background: rgb(231, 230, 218);
+  --text: rgb(48, 48, 45);
+  --white: rgb(241, 241, 241);
+  /* overflow-x: hidden; */
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  height: fit-content;
+  height: 100vh;
+  flex-direction: column;
+  z-index: 1;
+  font-family: Poppins;
+}
+
+main {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins/Poppins-Light.otf");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins/Poppins-Regular.otf");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins/Poppins-Medium.otf");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins/Poppins-Bold.otf");
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("/fonts/Poppins/Poppins-Black.otf");
+  font-weight: 1000;
+}
+
+@font-face {
+  font-family: Playfair_Display;
+  src: url("/fonts/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Playfair_Display;
+  src: url("/fonts/Playfair_Display/PlayfairDisplay-Italic-VariableFont_wght.ttf");
+  font-style: italic;
+}

@@ -1,0 +1,41 @@
+.navbar {
+  position: absolute;
+  width: 72%;
+  max-width: 920px;
+  height: 72px;
+  left: 50%;
+  top: 20px;
+  translate: -50% 0;
+  padding: 0 16px;
+  padding-left: 30px;
+  background-color: rgb(48, 48, 45, 0.9);
+  border-radius: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-logo {
+  font-family: Playfair_Display;
+  font-style: italic;
+  font-size: clamp(1rem, 1.32vw, 1.28rem);
+  font-weight: 700;
+  color: white;
+}
+
+.navbar-socials {
+  display: flex;
+  gap: 22px;
+  font-size: 0.76rem;
+  color: white;
+}
+
+.navbar-btn {
+  color: var(--text);
+  background-color: var(--white);
+  border: none;
+  padding: 20px 44px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 0.72rem;
+}
