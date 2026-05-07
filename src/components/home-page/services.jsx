@@ -33,15 +33,18 @@ export function Services() {
         }
       )
       .to(".service-display-card", {
-        scale: 0.85
+        scale: 0.85,
+        duration: 0.4
       })
       .to(".service-display-card-inner", {
         rotateY: 180,
-        stagger: 0.1
+        stagger: 0.1,
+        duration: 0.4
       })
       .to(".service-display-card", {
         borderRadius: 12,
-        overflow: "clip"
+        overflow: "clip",
+        duration: 0.2
       })
       .addLabel("syncPoint")
       .to(

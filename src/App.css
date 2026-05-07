@@ -43,7 +43,7 @@ html::view-transition {
 html,
 body,
 #root {
-  --background: rgb(231, 230, 218);
+  --background: rgb(216, 214, 195);
   --text: rgb(48, 48, 45);
   --white: rgb(241, 241, 241);
   /* overflow-x: hidden; */
