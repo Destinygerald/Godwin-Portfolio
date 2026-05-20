@@ -761,4 +761,13 @@
   .featured-work-card {
     height: 220px;
   }
+
+  .video-cover {
+    width: 100% !important;
+  }
+
+  .display-screen-inner {
+    width: 92%;
+    height: 50vh;
+  }
 }
