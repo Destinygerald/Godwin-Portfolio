@@ -161,72 +161,72 @@ export function Works() {
         <WorkCard
           image_source={gif11}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1M9h0yvJYP_R5o3UaTtKt4USuVf5cPbQq/preview"
+          uri="https://drive.google.com/file/d/1M9h0yvJYP_R5o3UaTtKt4USuVf5cPbQq/preview?autoplay=1"
           cover={img11}
         />
 
         <WorkCard
           image_source={gif8}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1JNub1BqWGe7vg9fqE7xwGODrsVeykt9E/preview"
+          uri="https://drive.google.com/file/d/1JNub1BqWGe7vg9fqE7xwGODrsVeykt9E/preview?autoplay=1"
           cover={img8}
         />
 
         <WorkCard
           image_source={gif7}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1nBcKNc9ONHAQqiNnUvgDRYQmbCsZZhi1/preview"
+          uri="https://drive.google.com/file/d/1nBcKNc9ONHAQqiNnUvgDRYQmbCsZZhi1/preview?autoplay=1"
           cover={img7}
         />
 
         <WorkCard
           image_source={gif1}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1V-k4FxeWCI2PlthcdXgtwSn_huRloMpc/preview"
+          uri="https://drive.google.com/file/d/1V-k4FxeWCI2PlthcdXgtwSn_huRloMpc/preview?autoplay=1"
           cover={img1}
         />
         <WorkCard
           image_source={gif2}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1ExryLBHrHc7n7zm77vA9gh0FIrWqbDyx/preview"
+          uri="https://drive.google.com/file/d/1ExryLBHrHc7n7zm77vA9gh0FIrWqbDyx/preview?autoplay=1"
           cover={img2}
         />
         <WorkCard
           image_source={gif3}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/17X4ec-Taszuwvct4etJnfiFCmpy1UM5X/preview"
+          uri="https://drive.google.com/file/d/17X4ec-Taszuwvct4etJnfiFCmpy1UM5X/preview?autoplay=1"
           cover={img3}
         />
         <WorkCard
           image_source={gif4}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1Ne3OwCvWNRLH0-wTa9Hp00F0q_gkTrux/preview"
+          uri="https://drive.google.com/file/d/1Ne3OwCvWNRLH0-wTa9Hp00F0q_gkTrux/preview?autoplay=1"
           cover={img4}
         />
         <WorkCard
           image_source={gif5}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1kUWl17uaIBrZdWgFMIhhmzoHeZc2FMGN/preview"
+          uri="https://drive.google.com/file/d/1kUWl17uaIBrZdWgFMIhhmzoHeZc2FMGN/preview?autoplay=1"
           cover={img5}
         />
         <WorkCard
           image_source={gif6}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1AmwKg6kf-8KkfptesekVXPf87MLF3IHq/preview"
+          uri="https://drive.google.com/file/d/1AmwKg6kf-8KkfptesekVXPf87MLF3IHq/preview?autoplay=1"
           cover={img6}
         />
 
         <WorkCard
           image_source={gif9}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1YBHMTPT0ppq9UjDTx_bWX8h9YjJWntOG/preview"
+          uri="https://drive.google.com/file/d/1YBHMTPT0ppq9UjDTx_bWX8h9YjJWntOG/preview?autoplay=1"
           cover={img9}
         />
 
         <WorkCard
           image_source={gif10}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1GphOP3FrXLq7xjGXYwinYDcXJF7AQ9U-/preview"
+          uri="https://drive.google.com/file/d/1GphOP3FrXLq7xjGXYwinYDcXJF7AQ9U-/preview?autoplay=1"
           cover={img10}
         />
       </div>
