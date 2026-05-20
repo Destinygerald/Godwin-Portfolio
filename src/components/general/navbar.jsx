@@ -4,6 +4,7 @@ import { CiMail } from "react-icons/ci";
 import { BsX } from "react-icons/bs";
 import { IoCaretUp, IoCaretDown } from "react-icons/io5";
 import { IoIosSend } from "react-icons/io";
+import { ThemeButton } from "../ui/themeButton";
 
 function Socials({ icon, link, label }) {
   return (
@@ -49,11 +50,22 @@ export function Navbar() {
   function closeContactForm() {
     setHideNav(false);
 
-    const timeout = setTimeout(() => {
-      setIsTriggered(false);
-    }, 600);
+    // // Add the exit animation
+    // const navbarContainer = document.querySelector(".navbar");
 
-    return () => clearTimeout(timeout);
+    // const anim_timeout = setTimeout(() => {
+    //   // navbarContainer.classList.add("nav-exit");
+    // }, 600);
+
+    const timeout = setTimeout(() => {
+      // navbarContainer.classList.remove("nav-exit");
+      setIsTriggered(false);
+    }, 1200);
+
+    return () => {
+      // clearTimeout(anim_timeout);
+      clearTimeout(timeout);
+    };
   }
 
   function elementClass(not_triggerd_class_arr, triggerd_class_arr) {
@@ -82,12 +94,15 @@ export function Navbar() {
             <span>Experiences</span>
           </div>
 
-          <button
-            className={elementClass(["navbar-btn"], ["navbar-hidden"])}
-            onClick={openContactForm}
-          >
-            Work With Me
-          </button>
+          <div className="nav-buttons">
+            <ThemeButton />
+            <button
+              className={elementClass(["navbar-btn"], ["navbar-hidden"])}
+              onClick={openContactForm}
+            >
+              Work With Me
+            </button>
+          </div>
         </>
       ) : (
         <>

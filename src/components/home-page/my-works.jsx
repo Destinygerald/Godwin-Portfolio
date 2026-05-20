@@ -1,30 +1,86 @@
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 gsap.registerPlugin(ScrollTrigger);
 
 import gif1 from "/gifs/Whomi.gif";
 import gif2 from "/gifs/CoinCircuit 2.gif";
-import gif3 from "/gifs/Copy of Showreel.gif";
+import gif3 from "/gifs/Copy of Fidelity Get Alert In A Million.gif";
 import gif4 from "/gifs/Diaspora.gif";
 import gif5 from "/gifs/CoinCircuit (1).gif";
 import gif6 from "/gifs/CashBridge.gif";
+import gif7 from "/gifs/Ar.gif";
+import gif8 from "/gifs/FRUTTA LYRICAL VIDEO.gif";
+import gif9 from "/gifs/Go Dark.gif";
+import gif10 from "/gifs/Script.gif";
+import gif11 from "/gifs/mamador.gif";
 
-function WorkCard({ label, image_source }) {
+import img1 from "/images/video-covers/whomi.png";
+import img2 from "/images/video-covers/coincircuit_2.png";
+import img3 from "/images/video-covers/fid.png";
+import img4 from "/images/video-covers/Disapora.png";
+import img5 from "/images/video-covers/coincircuit_1.png";
+import img6 from "/images/video-covers/cas.png";
+import img7 from "/images/video-covers/Ar.png";
+import img8 from "/images/video-covers/fruit.png";
+import img9 from "/images/video-covers/dark.png";
+import img10 from "/images/video-covers/script.png";
+import img11 from "/images/video-covers/mamador.png";
+
+import { BsX } from "react-icons/bs";
+
+function WorkCard({ label, image_source, handleClick, uri, cover }) {
   return (
-    <div className="featured-work-card">
-      <button className="featured-work-card-btn">
+    <div className="featured-work-card" onClick={() => handleClick(uri, cover)}>
+      {/* <button
+        className="featured-work-card-btn"
+        onClick={() => handleClick(uri, cover)}
+      >
         <div>{label || "label"}</div>
         <div>⇗</div>
-      </button>
+      </button> */}
 
       <img src={image_source} alt={label} />
     </div>
   );
 }
 
+function VideoFrame({ selectedUri, exit }) {
+  const [loading, setLoading] = useState(true);
+
+  return (
+    <div className="display-screen">
+      <div className="display-screen-inner">
+        {loading && (
+          <img
+            src={selectedUri.cover}
+            alt="Video Cover"
+            className="video-cover"
+          />
+        )}
+
+        <iframe
+          src={selectedUri.uri}
+          width="100%"
+          height="100%"
+          title="Video"
+          allow="autoplay"
+          loading="lazy"
+          allowFullScreen
+          onLoad={() => setLoading(false)}
+        />
+      </div>
+
+      <div className="display-screen-exit" onClick={exit}>
+        <BsX />
+      </div>
+    </div>
+  );
+}
+
 export function Works() {
+  const [selectedUri, setSelectedUri] = useState({ uri: "", cover: "" });
   const ref = useRef(null);
 
   useGSAP(() => {
@@ -34,28 +90,60 @@ export function Works() {
         start: "top 20%",
         // markers: true,
         toggleActions: "play none reverse reverse"
-      }
+      },
+      onComplete: () => ScrollTrigger.refresh()
     });
 
-    timeline
-      .from(".works-hdr", {
-        fontSize: "6.8rem",
-        duration: 0.8
-      })
-      .to(".works-hdr", {
-        height: 32
-      })
-      .fromTo(
-        ".works-txt-inner",
-        {
-          translateY: "100%"
-        },
-        {
-          translateY: 0,
-          duration: 0.4
-        }
-      );
+    const mm = gsap.matchMedia();
+
+    mm.add("(min-width: 720px)", () => {
+      timeline
+        .from(".works-hdr", {
+          fontSize: "6.8rem",
+          duration: 0.8
+        })
+        .to(".works-hdr", {
+          height: 32
+        })
+        .fromTo(
+          ".works-txt-inner",
+          {
+            translateY: "100%"
+          },
+          {
+            translateY: 0,
+            duration: 0.4
+          }
+        );
+    }).add("(max-width: 720px)", () => {
+      timeline
+        .from(".works-hdr", {
+          fontSize: "3.8rem",
+          duration: 0.8
+        })
+        .to(".works-hdr", {
+          height: 20
+        })
+        .fromTo(
+          ".works-txt-inner",
+          {
+            translateY: "100%"
+          },
+          {
+            translateY: 0,
+            duration: 0.4
+          }
+        );
+    });
   });
+
+  function handleClick(uri, cover) {
+    setSelectedUri({ uri, cover });
+  }
+
+  function exit() {
+    setSelectedUri({ uri: "", cover: "" });
+  }
 
   return (
     <div className="works" ref={ref}>
@@ -70,13 +158,80 @@ export function Works() {
       </div>
 
       <div className="works-gallery">
-        <WorkCard image_source={gif1} />
-        <WorkCard image_source={gif2} />
-        <WorkCard image_source={gif3} />
-        <WorkCard image_source={gif4} />
-        <WorkCard image_source={gif5} />
-        <WorkCard image_source={gif6} />
+        <WorkCard
+          image_source={gif11}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1M9h0yvJYP_R5o3UaTtKt4USuVf5cPbQq/preview"
+          cover={img11}
+        />
+
+        <WorkCard
+          image_source={gif8}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1JNub1BqWGe7vg9fqE7xwGODrsVeykt9E/preview"
+          cover={img8}
+        />
+
+        <WorkCard
+          image_source={gif7}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1nBcKNc9ONHAQqiNnUvgDRYQmbCsZZhi1/preview"
+          cover={img7}
+        />
+
+        <WorkCard
+          image_source={gif1}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1V-k4FxeWCI2PlthcdXgtwSn_huRloMpc/preview"
+          cover={img1}
+        />
+        <WorkCard
+          image_source={gif2}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1ExryLBHrHc7n7zm77vA9gh0FIrWqbDyx/preview"
+          cover={img2}
+        />
+        <WorkCard
+          image_source={gif3}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/17X4ec-Taszuwvct4etJnfiFCmpy1UM5X/preview"
+          cover={img3}
+        />
+        <WorkCard
+          image_source={gif4}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1Ne3OwCvWNRLH0-wTa9Hp00F0q_gkTrux/preview"
+          cover={img4}
+        />
+        <WorkCard
+          image_source={gif5}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1kUWl17uaIBrZdWgFMIhhmzoHeZc2FMGN/preview"
+          cover={img5}
+        />
+        <WorkCard
+          image_source={gif6}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1AmwKg6kf-8KkfptesekVXPf87MLF3IHq/preview"
+          cover={img6}
+        />
+
+        <WorkCard
+          image_source={gif9}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1YBHMTPT0ppq9UjDTx_bWX8h9YjJWntOG/preview"
+          cover={img9}
+        />
+
+        <WorkCard
+          image_source={gif10}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1GphOP3FrXLq7xjGXYwinYDcXJF7AQ9U-/preview"
+          cover={img10}
+        />
       </div>
+
+      {selectedUri.uri && <VideoFrame selectedUri={selectedUri} exit={exit} />}
     </div>
   );
 }

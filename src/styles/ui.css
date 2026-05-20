@@ -1,20 +1,38 @@
 .navbar {
-  position: absolute;
+  position: fixed;
   width: 72%;
   max-width: 920px;
   height: 72px;
   left: 50%;
+  z-index: 2;
   top: 20px;
   translate: -50% 0;
   padding: 0 16px;
   padding-left: 30px;
-  background-color: rgb(48, 48, 45, 0.9);
+  /* background-color: var(--nav-bck); */
   border-radius: 60px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   transition: all 0.6s;
+  overflow: hidden;
 }
+
+.navbar::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  background-color: var(--nav-bck);
+  backdrop-filter: blur(4px);
+  z-index: -1;
+}
+
+/* .navbar > * {
+  position: relative;
+  z-index: 1;
+} */
 
 .navbar-contact {
   height: 80vh;
@@ -32,6 +50,20 @@
 
   color: white;
   transition: all 0.6s;
+}
+
+/* .nav-exit {
+  height: 72px;
+  position: fixed;
+  top: 50vh;
+  translate: -50% -50%;
+  border-radius: 60px;
+} */
+
+.nav-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
 }
 
 .navbar-hidden {
@@ -55,9 +87,12 @@
   transition: all 0.6s;
 }
 
-.navbar-btn {
+.navbar-btn,
+.theme-button {
   color: var(--text);
   background-color: var(--white);
+  background-color: white;
+  color: rgb(46, 46, 46);
   /* background-color: white; */
   border: none;
   font-weight: 600;
@@ -66,6 +101,17 @@
   border-radius: 30px;
   cursor: pointer;
   font-size: 0.72rem;
+}
+
+.theme-button {
+  border-radius: 8px;
+  font-size: 0.88rem;
+  padding: unset;
+  height: 40px;
+  width: 40px;
+  color: white;
+  border: 1px solid white;
+  background-color: transparent;
 }
 
 .contact {
@@ -122,7 +168,8 @@
 
 .contact-form {
   width: 50%;
-  height: 80%;
+  max-height: 80%;
+  height: fit-content;
   background-color: rgba(80, 80, 80, 0.539);
   border-radius: 16px;
   margin-top: 40px;

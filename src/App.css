@@ -40,12 +40,16 @@ html::view-transition {
   }
 }
 
-html,
-body,
-#root {
+body {
   --background: rgb(216, 214, 195);
   --text: rgb(48, 48, 45);
   --white: rgb(241, 241, 241);
+  --nav-bck: rgb(48, 48, 45, 0.9);
+}
+
+html,
+body,
+#root {
   /* overflow-x: hidden; */
   width: 100%;
   min-height: 100%;
@@ -55,6 +59,13 @@ body,
   flex-direction: column;
   z-index: 1;
   font-family: Poppins;
+}
+
+.dark {
+  --background: rgb(44, 45, 41);
+  --text: rgb(255, 255, 255);
+  --white: rgb(72, 73, 68);
+  --nav-bck: rgba(255, 255, 255, 0.102);
 }
 
 main {

@@ -13,60 +13,121 @@ export function Services() {
   const card3Ref = useRef();
 
   useGSAP(() => {
-    const timeline = gsap.timeline({
-      scrollTrigger: {
-        trigger: ref.current,
-        start: "top 30%",
-        // markers: true,
-        toggleActions: "play none reverse reverse"
-      }
-    });
-
-    timeline
-      .fromTo(
-        ".home-page-services-hdr-text",
-        {
-          y: "100%"
-        },
-        {
-          y: 0
+    const mm = gsap.matchMedia();
+    // For PC
+    mm.add("(min-width: 720px)", () => {
+      const timeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: ref.current,
+          start: "top 20%",
+          // markers: true,
+          toggleActions: "play none none reverse"
         }
-      )
-      .to(".service-display-card", {
-        scale: 0.85,
-        duration: 0.4
-      })
-      .to(".service-display-card-inner", {
-        rotateY: 180,
-        stagger: 0.1,
-        duration: 0.4
-      })
-      .to(".service-display-card", {
-        borderRadius: 12,
-        overflow: "clip",
-        duration: 0.2
-      })
-      .addLabel("syncPoint")
-      .to(
-        card1Ref.current,
-        {
-          rotate: -15,
-          translateX: 40,
-          translateY: -30,
-          transformOrigin: "right bottom"
-        },
-        "syncPoint"
-      )
-      .to(
-        card3Ref.current,
-        {
-          rotate: 15,
-          translateX: -40,
-          translateY: -30,
-          transformOrigin: "left bottom"
-        },
-        "syncPoint"
-      );
+      });
+
+      timeline
+        .fromTo(
+          ".home-page-services-hdr-text",
+          {
+            y: "100%"
+          },
+          {
+            y: 0
+          }
+        )
+        .to(".service-display-card", {
+          scale: 0.85,
+          duration: 0.4
+        })
+        .to(".service-display-card-inner", {
+          rotateY: 180,
+          stagger: 0.1,
+          duration: 0.4
+        })
+        .to(".service-display-card", {
+          borderRadius: 12,
+          overflow: "clip",
+          duration: 0.2
+        })
+        .addLabel("syncPoint")
+        .to(
+          card1Ref.current,
+          {
+            rotate: -15,
+            translateX: 40,
+            translateY: -30,
+            transformOrigin: "right bottom"
+          },
+          "syncPoint"
+        )
+        .to(
+          card3Ref.current,
+          {
+            rotate: 15,
+            translateX: -40,
+            translateY: -30,
+            transformOrigin: "left bottom"
+          },
+          "syncPoint"
+        );
+    })
+      // For Mobile
+      .add("(max-width: 720px)", () => {
+        const timeline = gsap.timeline({
+          scrollTrigger: {
+            trigger: ref.current,
+            start: "top 20%",
+            // markers: true,
+            toggleActions: "play none none reverse"
+          }
+        });
+
+        timeline
+          .fromTo(
+            ".home-page-services-hdr-text",
+            {
+              y: "100%"
+            },
+            {
+              y: 0
+            }
+          )
+          .to(".service-display-card", {
+            scale: 0.85,
+            duration: 0.4
+          })
+          .to(".service-display-card-inner", {
+            rotateY: 180,
+            stagger: 0.1,
+            duration: 0.4
+          })
+          .to(".service-display-card", {
+            borderRadius: 12,
+            overflow: "clip",
+            duration: 0.2
+          })
+          .addLabel("syncPoint")
+          .to(
+            card1Ref.current,
+            {
+              rotate: -8,
+              translateX: 30,
+              // translateY: -30,
+              transformOrigin: "left bottom"
+            },
+            "syncPoint"
+          )
+          .to(
+            card3Ref.current,
+            {
+              rotate: 8,
+              translateX: 30,
+              // translateY: -30,
+              transformOrigin: "left bottom"
+            },
+            "syncPoint"
+          );
+      });
   });
 
   return (
@@ -121,7 +182,7 @@ export function Services() {
               <div className="service-display-card-back">
                 <div className="service-display-card-back-icon"></div>
                 <div className="service-display-card-back-hdr">
-                  AI Visual Creation
+                  AI Video Creator
                 </div>
                 <div className="service-display-card-back-txt">
                   As a visual director, I learned to see the bigger picture.

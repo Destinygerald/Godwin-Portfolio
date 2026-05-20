@@ -1,3 +1,38 @@
+import { useRef } from "react";
+// import gsap from "gsap";
+// import { ScrollTrigger } from "gsap/ScrollTrigger";
+// import { useGSAP } from "@gsap/react";
+// gsap.registerPlugin(ScrollTrigger);
+
+function Separator() {
+  const ref = useRef();
+
+  // useGSAP(() => {
+  //   gsap.fromTo(
+  //     ".separator-ball",
+  //     {
+  //       scale: 0
+  //     },
+  //     {
+  //       scale: 1,
+  //       scrollTrigger: {
+  //         trigger: ref.current,
+  //         start: "top 60%"
+  //         // markers: true
+  //         // scrub: 0.8
+  //       }
+  //     }
+  //   );
+  // });
+
+  return (
+    <div className="experiences-separator" ref={ref}>
+      <div class="separator-ball" />
+      <div class="separator-line" />
+    </div>
+  );
+}
+
 export function Experiences() {
   return (
     <div className="experiences">
@@ -9,10 +44,7 @@ export function Experiences() {
           <span>Sept 2024 - Present</span>
         </div>
         <div className="experiences-main-cnt">
-          <div className="experiences-separator">
-            <div />
-            <div />
-          </div>
+          <Separator />
 
           <div className="experiences-main-text">
             <span>Senior Executive, Motion Designer</span>
@@ -50,10 +82,7 @@ export function Experiences() {
           <span>Sept 2025 - Jan 20</span>
         </div>
         <div className="experiences-main-cnt">
-          <div className="experiences-separator">
-            <div />
-            <div />
-          </div>
+          <Separator />
 
           <div className="experiences-main-text">
             <span>Creative Designer</span>
@@ -81,10 +110,7 @@ export function Experiences() {
           <span>Jan 2026 - Feb 2026</span>
         </div>
         <div className="experiences-main-cnt">
-          <div className="experiences-separator">
-            <div />
-            <div />
-          </div>
+          <Separator />
 
           <div className="experiences-main-text">
             <span>Motion Designer</span>
@@ -111,10 +137,7 @@ export function Experiences() {
           <span>Oct 2025 - Nov 2025</span>
         </div>
         <div className="experiences-main-cnt">
-          <div className="experiences-separator">
-            <div />
-            <div />
-          </div>
+          <Separator />
 
           <div className="experiences-main-text">
             <span>Video Editor</span>
