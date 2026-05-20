@@ -15,6 +15,7 @@ import gif8 from "/gifs/FRUTTA LYRICAL VIDEO.gif";
 import gif9 from "/gifs/Go Dark.gif";
 import gif10 from "/gifs/Script.gif";
 import gif11 from "/gifs/mamador.gif";
+import gif12 from "/gifs/Indomie AI.gif";
 
 import img1 from "/images/video-covers/whomi.png";
 import img2 from "/images/video-covers/coincircuit_2.png";
@@ -27,6 +28,7 @@ import img8 from "/images/video-covers/fruit.png";
 import img9 from "/images/video-covers/dark.png";
 import img10 from "/images/video-covers/script.png";
 import img11 from "/images/video-covers/mamador.png";
+import img12 from "/images/video-covers/indomie.png";
 
 import { BsX } from "react-icons/bs";
 
@@ -173,6 +175,13 @@ export function Works() {
         />
 
         <WorkCard
+          image_source={gif12}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1a2HpbSf3HG7FQeaMS2BAnKgHdcWio6kC/preview?autoplay=1"
+          cover={img12}
+        />
+
+        <WorkCard
           image_source={gif7}
           handleClick={handleClick}
           uri="https://drive.google.com/file/d/1nBcKNc9ONHAQqiNnUvgDRYQmbCsZZhi1/preview?autoplay=1"
@@ -194,7 +203,7 @@ export function Works() {
         <WorkCard
           image_source={gif3}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/17X4ec-Taszuwvct4etJnfiFCmpy1UM5X/preview?autoplay=1"
+          uri="https://drive.google.com/file/d/1MIru1Y0U6pR-Qbj19chBiiktMYlL3PsZ/preview?autoplay=1"
           cover={img3}
         />
         <WorkCard
