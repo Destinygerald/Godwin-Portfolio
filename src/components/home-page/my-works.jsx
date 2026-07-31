@@ -9,26 +9,30 @@ import gif2 from "/gifs/CoinCircuit 2.gif";
 import gif3 from "/gifs/Copy of Fidelity Get Alert In A Million.gif";
 import gif4 from "/gifs/Diaspora.gif";
 import gif5 from "/gifs/CoinCircuit (1).gif";
-import gif6 from "/gifs/CashBridge.gif";
+// import gif6 from "/gifs/CashBridge.gif";
+
 import gif7 from "/gifs/Ar.gif";
-import gif8 from "/gifs/FRUTTA LYRICAL VIDEO.gif";
+// import gif8 from "/gifs/FRUTTA LYRICAL VIDEO.gif";
+import gif8 from "/gifs/ai-vid-1.gif";
 import gif9 from "/gifs/Go Dark.gif";
 import gif10 from "/gifs/Script.gif";
-import gif11 from "/gifs/mamador.gif";
-import gif12 from "/gifs/Indomie AI.gif";
+import gif11 from "/gifs/ai-vid-2.gif";
+import gif12 from "/gifs/ai-vid-3.gif";
+// import gif11 from "/gifs/mamador.gif";
+// import gif12 from "/gifs/Indomie AI.gif";
 
 import img1 from "/images/video-covers/whomi.png";
 import img2 from "/images/video-covers/coincircuit_2.png";
 import img3 from "/images/video-covers/fid.png";
 import img4 from "/images/video-covers/Disapora.png";
 import img5 from "/images/video-covers/coincircuit_1.png";
-import img6 from "/images/video-covers/cas.png";
+
 import img7 from "/images/video-covers/Ar.png";
-import img8 from "/images/video-covers/fruit.png";
+import img8 from "/images/video-covers/ai-1.png";
 import img9 from "/images/video-covers/dark.png";
 import img10 from "/images/video-covers/script.png";
-import img11 from "/images/video-covers/mamador.png";
-import img12 from "/images/video-covers/indomie.png";
+import img11 from "/images/video-covers/ai-2.png";
+import img12 from "/images/video-covers/ai-3.png";
 
 import { BsX } from "react-icons/bs";
 
@@ -151,6 +155,13 @@ export function Works() {
     <div className="works" ref={ref}>
       <div className="works-hdr">Featured Works</div>
 
+      {/* <div className="work-hdr-filter">
+        <button>All</button>
+        <button>Motion Design</button>
+        <button>Ai Video</button>
+        <button></button>
+      </div> */}
+
       <div className="works-txt">
         <div className="works-txt-inner">
           Each project here represents a step forward. Different challenges.
@@ -163,21 +174,21 @@ export function Works() {
         <WorkCard
           image_source={gif11}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1M9h0yvJYP_R5o3UaTtKt4USuVf5cPbQq/preview?autoplay=1"
+          uri="https://drive.google.com/file/d/1vd47pmeaHzdTQa_ALV7OzZWgP9FvhVc_/preview?autoplay=1"
           cover={img11}
         />
 
         <WorkCard
           image_source={gif8}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1JNub1BqWGe7vg9fqE7xwGODrsVeykt9E/preview?autoplay=1"
+          uri="https://drive.google.com/file/d/1nSjpk3L6tjy_hazCgAoD3zTMst9Zk-DO/preview?autoplay=1"
           cover={img8}
         />
 
         <WorkCard
           image_source={gif12}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1a2HpbSf3HG7FQeaMS2BAnKgHdcWio6kC/preview?autoplay=1"
+          uri="https://drive.google.com/file/d/1vd47pmeaHzdTQa_ALV7OzZWgP9FvhVc_/preview?autoplay=1"
           cover={img12}
         />
 
@@ -218,12 +229,12 @@ export function Works() {
           uri="https://drive.google.com/file/d/1kUWl17uaIBrZdWgFMIhhmzoHeZc2FMGN/preview?autoplay=1"
           cover={img5}
         />
-        <WorkCard
+        {/* <WorkCard
           image_source={gif6}
           handleClick={handleClick}
           uri="https://drive.google.com/file/d/1AmwKg6kf-8KkfptesekVXPf87MLF3IHq/preview?autoplay=1"
           cover={img6}
-        />
+        /> */}
 
         <WorkCard
           image_source={gif9}

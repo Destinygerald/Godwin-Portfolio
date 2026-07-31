@@ -12,8 +12,8 @@ export default function Page() {
       <Navbar />
       <Banner />
       <Services />
-      <About />
       <Works />
+      <About />
       <Experiences />
     </div>
   );

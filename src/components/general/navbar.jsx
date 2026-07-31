@@ -95,13 +95,13 @@ export function Navbar() {
           </div>
 
           <div className="nav-buttons">
-            <ThemeButton />
-            <button
+            {/* <ThemeButton /> */}
+            {/* <button
               className={elementClass(["navbar-btn"], ["navbar-hidden"])}
               onClick={openContactForm}
             >
               Work With Me
-            </button>
+            </button> */}
           </div>
         </>
       ) : (
