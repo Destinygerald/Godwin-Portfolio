@@ -9,7 +9,7 @@ import gif2 from "/gifs/CoinCircuit 2.gif";
 import gif3 from "/gifs/Copy of Fidelity Get Alert In A Million.gif";
 import gif4 from "/gifs/Diaspora.gif";
 import gif5 from "/gifs/CoinCircuit (1).gif";
-// import gif6 from "/gifs/CashBridge.gif";
+import gif6 from "/gifs/Bitcoin_Cash.gif";
 
 import gif7 from "/gifs/Ar.gif";
 // import gif8 from "/gifs/FRUTTA LYRICAL VIDEO.gif";
@@ -26,7 +26,7 @@ import img2 from "/images/video-covers/coincircuit_2.png";
 import img3 from "/images/video-covers/fid.png";
 import img4 from "/images/video-covers/Disapora.png";
 import img5 from "/images/video-covers/coincircuit_1.png";
-
+import img6 from "/images/video-covers/Bitcoin_Cash.png";
 import img7 from "/images/video-covers/Ar.png";
 import img8 from "/images/video-covers/ai-1.png";
 import img9 from "/images/video-covers/dark.png";
@@ -229,12 +229,12 @@ export function Works() {
           uri="https://drive.google.com/file/d/1kUWl17uaIBrZdWgFMIhhmzoHeZc2FMGN/preview?autoplay=1"
           cover={img5}
         />
-        {/* <WorkCard
+        <WorkCard
           image_source={gif6}
           handleClick={handleClick}
-          uri="https://drive.google.com/file/d/1AmwKg6kf-8KkfptesekVXPf87MLF3IHq/preview?autoplay=1"
+          uri="https://drive.google.com/file/d/1x30022cib6LiITyRIVI8bC8Z3b4UU5WY/preview?autoplay=1"
           cover={img6}
-        /> */}
+        />
 
         <WorkCard
           image_source={gif9}
