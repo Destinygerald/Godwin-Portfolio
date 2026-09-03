@@ -12,14 +12,12 @@ import gif5 from "/gifs/CoinCircuit (1).gif";
 import gif6 from "/gifs/Bitcoin_Cash.gif";
 
 import gif7 from "/gifs/Ar.gif";
-// import gif8 from "/gifs/FRUTTA LYRICAL VIDEO.gif";
 import gif8 from "/gifs/ai-vid-1.gif";
 import gif9 from "/gifs/Go Dark.gif";
 import gif10 from "/gifs/Script.gif";
 import gif11 from "/gifs/ai-vid-2.gif";
 import gif12 from "/gifs/ai-vid-3.gif";
-// import gif11 from "/gifs/mamador.gif";
-// import gif12 from "/gifs/Indomie AI.gif";
+import gif13 from "/gifs/KOVA.gif";
 
 import img1 from "/images/video-covers/whomi.png";
 import img2 from "/images/video-covers/coincircuit_2.png";
@@ -33,6 +31,7 @@ import img9 from "/images/video-covers/dark.png";
 import img10 from "/images/video-covers/script.png";
 import img11 from "/images/video-covers/ai-2.png";
 import img12 from "/images/video-covers/ai-3.png";
+import img13 from "/images/video-covers/KOVA.png";
 
 import { BsX } from "react-icons/bs";
 
@@ -171,6 +170,13 @@ export function Works() {
       </div>
 
       <div className="works-gallery">
+        <WorkCard
+          image_source={gif13}
+          handleClick={handleClick}
+          uri="https://drive.google.com/file/d/1CoLXpgt2cBW4wGeRlM2B_G9mCGyTuQ6w/preview?autoplay=1"
+          cover={img13}
+        />
+
         <WorkCard
           image_source={gif11}
           handleClick={handleClick}
